@@ -1,0 +1,275 @@
+* {margin: 0;
+padding: 0;
+box-sizing: border-box;} /* copiar e colar para todos sites */
+
+#principal {display: flex;
+flex-direction: column;}
+
+.perfilrdd{
+    height: 170px;
+    width: 170px;
+    border-radius: 50%;
+    
+}
+.sct01>ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+
+}
+.sct01>ul>li{
+    margin-bottom: 20px;
+    font-size: 19px;
+    font-family:  "Montserrat", sans-serif;    
+    line-height: 30px;
+    
+}
+
+
+.new{
+    font-size: 18px;
+    margin-top: 180px;
+    font-family: "Poppins", sans-serif;
+}
+
+.sct01 {
+    padding-top: 3em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 34%;
+    height: 100vh;
+    position: sticky;
+    left: 0;
+    top: 0;
+    background-color: whitesmoke;
+    line-height: 90px;
+    
+}
+
+body{
+display: flex;
+flex-direction: row;
+height: 400vh;
+font-family: "Poppins", sans-serif;
+}
+header{
+    display: flex;
+    flex-wrap: wrap;
+}
+#txthello{
+    position: absolute;
+    z-index: 9999999;
+    font-size: 35px;
+    color: #bfbfbf ;
+    top: 110px;
+    margin-left: 60px;
+    
+}
+#txtlouie{
+    position: relative;
+    top: -200px;
+    font-size: 80px;
+    color: #ededed;
+    font-family: "Poppins", sans-serif;
+
+
+}
+.img1{
+  background-image: url(author-2.jpg);
+  width: 50%;
+  height: 950px;
+  background-position: center;
+}
+
+.ladinho{ width: 50%;
+display: flex;
+flex-direction: column;
+justify-content: center;}
+
+
+span{
+    color: #ccb78f;
+}
+
+#h1txt{
+    font-size: 40px;
+    font-family:  "Montserrat", sans-serif;    
+    margin-top: -210px;
+    margin-left: 70px;
+    line-height: 60px;
+    
+}
+#txtpft{
+    font-family: "Montserrat", sans-serif;  
+    font-size: 18px;
+    color: #999999;
+    margin-left: 70px;
+    margin-top: 40px;
+    line-height: 35px;
+}
+
+#assn{
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-size: 40px;
+    color: #000000CC;
+    margin-left: 70px;
+    font-weight: 300;
+    margin-top: 50px;
+   
+}
+    
+.divicn{
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.icntwiter{
+   margin-left: 50px;
+    width: 30px;
+  height: 30px;
+}
+.icnfacebook{
+   margin-left: 50px;
+     width: 30px;
+  height: 30px;
+}
+.icninsta{
+    margin-left: 50px;
+      width: 30px;
+  height: 30px;
+}
+#txtfoloow{
+    
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+    
+}
+footer{
+    text-align: center;
+    margin-top: 100px;
+    
+   
+}
+#divimg{
+margin-top: 50px;
+display: flex;
+width: 220px;
+height: 200px;
+margin-left: 150px;
+
+}
+
+.footer {
+    background: #1f1f1f;
+    color: #fff;
+    padding: 60px 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 12px;
+    color: #bdbdbd;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 5px;
+}
+
+.gallery img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    color: #aaa;
+}
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:25px;
+    padding:30px;
+}
+
+.item{
+    position:relative;
+    overflow:hidden;
+}
+
+.item img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    display:block;
+    transition:0.4s;
+}
+
+/* Overlay escuro */
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.55);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+
+    padding:30px;
+
+    opacity:0;
+    transition:0.4s;
+}
+
+.overlay h3{
+    color:white;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.overlay p{
+    color:white;
+    text-transform:uppercase;
+    letter-spacing:3px;
+}
+
+/* Hover */
+.item:hover .overlay{
+    opacity:1;
+}
+
+.item:hover img{
+    transform:scale(1.08);
+}
